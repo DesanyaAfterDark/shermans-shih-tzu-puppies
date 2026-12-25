@@ -172,7 +172,7 @@
   function priceAnswer() {
     return [
       paragraph(["AKC registered Shih Tzu puppies: $1,600. CKC puppies: none available right now."]),
-      paragraph(["Visit and meet the puppies, put down a $600 non-refundable deposit to hold your puppy, then when the puppy is old enough to go home you pick up in person and pay the remaining balance."])
+      paragraph(["Visit and meet the puppies, put down a $400 non-refundable deposit to hold your puppy, then when the puppy is old enough to go home you pick up in person and pay the remaining balance."])
     ];
   }
 
